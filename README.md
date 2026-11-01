@@ -44,6 +44,11 @@ No AI runs inside the app. Engineered with Claude, by Anthropic: no partnership,
 
 Your phone is the mic. Every other phone in the room is the speaker, and the voice and the song play in sync on all of them. Pass the mic, sing a duet, and the lyrics follow on the big screen. The 46-second film: [on YouTube](https://youtu.be/rfW2XavS0_g) · [the page, with the transcript](https://synkengine.com/karaoke/?ref=github) · [the Short](https://youtube.com/shorts/K5O9wmlc30M)
 
+## 🎙 What's new
+
+- **6.61 · Speech, on every phone:** tap Speech in a party and your phone is the microphone, every other phone a speaker, at the same instant, over the party's Wi-Fi (built on Karaoke Mode's voice path; the music pauses and comes back at its place). The 50-second explainer: [synkengine.com/speech](https://synkengine.com/speech/?ref=github) · [on YouTube](https://youtu.be/fQlTZ1q76x4) · [the Short](https://youtube.com/shorts/TUPl1QeW5Ug)
+- **6.61 · Bluetooth, in sync:** earbuds, headphones and a Bluetooth speaker join the party on the same beat. A Bluetooth output's delay is measured in the party and remembered per device: a speaker times itself with two soft sounds once the phone knows it is a speaker; earphones are timed with one earbud held to the microphone; your ear can nudge it 5 ms at a time. The 82-second explainer: [synkengine.com/bluetooth](https://synkengine.com/bluetooth/?ref=github) · [on YouTube](https://youtu.be/7rqH9SqC_mg)
+
 ## Engineered with Claude (day 43, 4 October)
 
 ![Engineered with Claude: six AI agents, three apps, one party clock](engineered-with-claude.jpg)
@@ -75,6 +80,19 @@ What we work on, and write about on [LinkedIn](https://www.linkedin.com/company/
 - **Built in Mauritius** by one person working with two AI models.
 
 **The articles:** [It learns your phones, not your habits](LEARNING-MODEL.md), the learning model inside SynkEngine: ten numbers that decide what to believe, three memories that never leave the party, and why that beat a neural network on the arithmetic (15 min).
+
+### Bluetooth, in numbers
+
+Four terrace tests (24, 25, 27 and 31 October 2026) gave the Bluetooth feature one rule: **a Bluetooth output's delay is measured in the party and remembered per device.**
+
+- **What the phone knows.** Android trusts a device's own AVDTP 1.3 delay report only between 50 and 1000 ms; a device that reports nothing gets the buffer's latency plus a fixed 200 ms (`kExtraAudioSyncMs`, AOSP `stream_apis.cc`). The same device measured 244 ms on a Pixel 3 XL and 484 ms on a Mate 20 Pro (Android Authority).
+- **Why a millisecond matters.** Sound moves 34 cm in 1 ms. Two phones playing the same song Δ apart notch it at f = (2k+1)/(2Δ): 500 Hz, 1.5 kHz, 2.5 kHz for Δ = 1 ms. The ear fuses the two up to about 30–40 ms; at 200 ms the second copy is an echo.
+- **One device, two numbers (24 Oct).** One pair of earbuds: 91 ms for the song it joined in, 216 ms for the next song that started on it, two media pipelines. 6.61.3 keeps both per device; 6.61.4 keeps them against the phone's own speaker and seeds a new device from Android's own report when it is between 60 and 350 ms.
+- **Not a constant (31 Oct).** Every number carried in from another party was off by 100–400 ms; a speaker filed as "earphones" never timed itself. 6.61.6 asks "earphones or a speaker?" and never flips it on one tap, and offers the device's check after five hand tunes. A speaker times itself (two soft sounds); earphones are timed with one earbud held to the microphone.
+- **A speech** plays on every device at the same party instant, so the party waits for its slowest output: 240 ms with phones only, 400 ms with a Bluetooth speaker in the party.
+- **The bench, 6.61.6:** six review rounds, 113 planted bugs caught, 741 integration checks three times, a 180 s soak of 2,246 actions, a byte-identical rebuild.
+
+The full note, with the maths and the sources: [synkengine.com/geek-corner](https://synkengine.com/geek-corner/?ref=github) · the 82-second explainer: [synkengine.com/bluetooth](https://synkengine.com/bluetooth/?ref=github)
 
 ## How it works, for engineers
 
