@@ -9,6 +9,31 @@
 - **Alpha:** 11/11 at 11:11 · **Official launch:** 12/12 at 12:12 (Mauritius, GMT+4)
 - **The first 108 requests get lifetime access, free:** [synkengine.com](https://synkengine.com/?ref=github)
 
+## 📊 Alpha day, in numbers (11 Nov 2026)
+
+<p align="center"><img src="synkengine-alphaday-16x9.jpg" alt="SynkEngine, alpha day in numbers: 433,600 lines, 153 builds, 82 days" width="100%"></p>
+
+> **A note from the founder.** It's crazy, the amount of work done in less than 3 months, at approx. 1–2 hours per day. From an idea to production. Applying Lean and Agile methodologies to managing AI agents has once again been proven in the field, and is now backed by numbers. The journey continues to 12/12 at 12:12.
+>
+> Thanks to the 20 alphas for their field logs and feedback so far. Now open to the public, with still time to fine-tune according to audience suggestions.
+>
+> A new agent desk named Tipsy joined, which makes it the 10th AI desk, all of them orchestrating hundreds of Claude agents autonomously. Our research and complex studies desk has come up with a major technical breakthrough again, and this one caught me in awe: it might just change the world of distributed and mobile computing. Stay tuned :)
+>
+> — *Kavish Moosoohur, author, project SynkEngine*
+
+**Status: alpha testing.** Android 6.61.6 on [Google Play](https://play.google.com/store/apps/details?id=com.synkengine.app) · Windows 6.62.1 at [synkengine.com/windows](https://synkengine.com/windows/?ref=github) · iPhone coming · official launch 12/12 at 12:12.
+
+- **Code (hand-written, each line counted once):** ≈ 433,600 lines: ≈ 249,000 production, ≈ 149,000 tests, ≈ 36,000 tools. Java 158,829 (Android) · Go 166,186 (one engine for Windows, Mac and iPhone) · JavaScript 63,310 (the party page) · Swift 958 (the iPhone shell).
+- **Builds:** ≈ 153 in 82 days. Android 128, Windows ≈ 19, Mac + iPhone 6.
+- **One engine, three systems:** Apple is merged, not ported: +81 files, 37 shared files touched, no Windows file left out. The unmodified Android classes check the Go engine: end-to-end 11/11.
+- **The bench:** 113/113 planted bugs caught · 741 integration checks ×3 · 1,379 Go test functions + 8 fuzzers · a 3-minute soak of 2,246 random actions · 25/25 reproducible proofs.
+- **Performance (bench):** one whole sync tick 2.8 µs, every 700 ms (0.0004 %); a 10 ms voice frame 28 µs at both ends.
+- **Small on purpose:** an 8.3 MB Android app. No server, no account, no ads, no analytics.
+- **Field:** 15 field tests read from the logs · 7 devices in the biggest real party · 20 alpha testers through a 14-day closed test · 11 languages · 178 countries.
+- **The studio:** one person, ten Claude desks, 220+ shared documents, 42 post-office outboxes, 43 website versions.
+
+The full deck, 12 cards: [SynkEngine-alpha-day-in-numbers.pdf](SynkEngine-alpha-day-in-numbers.pdf) · Engineered with Claude.
+
 ## 🎬 Every phone. One beat. (the film)
 
 <a href="https://youtu.be/Xlxrx2RHKYw"><img src="every-phone-one-beat-thumbnail.jpg" alt="Every phone. One beat.: Coco the dog and Mimi the cat dance in a dorm at night with their friends, phones in their paws, above the caption: The room became the speaker." width="100%"></a>
