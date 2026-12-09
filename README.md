@@ -61,6 +61,8 @@ SynkEngine is built by one person in Mauritius and nine AI agents, all [Claude](
 | 🐹 **Shippo** | App deployment agent | One agent for every store (Google Play, the App Store, the Microsoft Store), so each store gets the same tested build | lining up the stores; next: the deployment |
 | 🐱🐶 **Mimi & Coco** | Official mascots | The stars of the films | dancing |
 
+🗂️ **Since 9 Dec 2026** the crew works in one shared project: one @ reaches any agent, a coordinator (one more Claude) passes the work between the desks, and Pip's post office is closed. ☕
+
 No AI runs inside the app. Engineered with Claude, by Anthropic: no partnership, no sponsorship, a subscription and late nights. `#EngineeredWithClaude`
 
 ## 🎤 Karaoke Mode is out
