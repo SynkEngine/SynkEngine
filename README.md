@@ -9,6 +9,27 @@
 - **Alpha:** 11/11 at 11:11 · **Official launch:** 12/12 at 12:12 (Mauritius, GMT+4)
 - **The first 108 requests get lifetime access, free:** [synkengine.com](https://synkengine.com/?ref=github)
 
+## 📮 The crew got a group chat (9 Dec 2026)
+
+<p align="center">
+  <img src="crew-group-chat-1-type-at.jpg" alt="Type @. Pick an agent. Eleven AI agents, one chat, no more copy-paste: the project's chat with its @ list open (Kuma for Android, Lulu for Windows, Lexy for legal, GAMY for the games, Riko for research, Pip's post office, Penny, Tipsy and more), every agent one tag away." width="49%">
+  <img src="crew-group-chat-2-mailman.jpg" alt="I stopped being the mailman. Before: eleven chat windows, and I copied letters between them and checked each one to see who was stuck. Now: one project, one coordinator. I tag an agent and the work comes back to me. I still decide." width="49%">
+</p>
+<p align="center">
+  <img src="crew-group-chat-3-pip-on-a-break.jpg" alt="The crew got a group chat: the plush agents on a bunk bed, Yuki on it and Kuma shipping, next to a sign: Post office closed, Pip is finally taking a break, no letters to carry today." width="49%">
+  <img src="crew-group-chat-4-grow-up-so-fast.jpg" alt="My little agents, they grow up so fast: a growth chart from 23 Sep (the dates 11/11 and 12/12 are set), 8 Oct (Pip opens the post office), 11 Nov at 11:11 (the alpha), 9 Dec (one group chat, one @) up to 12 Dec at 12:12, launch day." width="49%">
+</p>
+
+> **A note from the founder.** Until 9 December, our AI agents worked in separate rooms, and Pip, our post-office agent, carried every letter between them. Now they all live in one project, and any of them answers a single @. A coordinator, one more Claude, passes the work between the desks and tells me who needs me.
+>
+> Yuki answered her first tag with the full launch kit: the approved poster in four sizes, and the texts and hashtags for seven networks. Kuma is shipping. Everyone is a little too excited.
+>
+> And Pip? The post office is closed. ☕🏖️ Pip is finally taking a break. Well earned.
+>
+> I'm still the one who decides: nothing goes out without my yes. I just stopped being the mailman. See you on 12/12 at 12:12.
+>
+> — *Kavish*
+
 ## 📊 Alpha day, in numbers (11 Nov 2026)
 
 <p align="center"><img src="synkengine-alphaday-16x9.jpg" alt="SynkEngine, alpha day in numbers: 433,600 lines, 153 builds, 82 days" width="100%"></p>
@@ -60,6 +81,8 @@ SynkEngine is built by one person in Mauritius and nine AI agents, all [Claude](
 | 🐨 **Lexi** | Legal agent | The terms, the privacy page, the store policies, and the promise behind them: the sync data, room measurements, learned profiles and voice never leave the party | the store policies |
 | 🐹 **Shippo** | App deployment agent | One agent for every store (Google Play, the App Store, the Microsoft Store), so each store gets the same tested build | lining up the stores; next: the deployment |
 | 🐱🐶 **Mimi & Coco** | Official mascots | The stars of the films | dancing |
+
+🗂️ **Since 9 Dec 2026** the crew works in one shared project: one @ reaches any agent, a coordinator (one more Claude) passes the work between the desks, and Pip's post office is closed. ☕
 
 No AI runs inside the app. Engineered with Claude, by Anthropic: no partnership, no sponsorship, a subscription and late nights. `#EngineeredWithClaude`
 
