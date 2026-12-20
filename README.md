@@ -4,12 +4,79 @@
 
 # SynkEngine
 
-**Every phone in the room becomes one speaker.** SynkEngine plays the same song on every phone in the room at the same instant, over your own Wi-Fi, so a table of phones sounds like one big speaker. It also plays movies and anime in sync, merges up to four phones into one bigger screen, and turns the phones into a karaoke system. Android and Windows now; iPhone is on its way.
+**The phones in the room become one speaker.** SynkEngine plays the same song on the phones in the room, in sync over your own Wi-Fi, so a table of phones sounds like one big speaker. It also plays movies and anime in sync, merges up to four phones into one bigger screen, and turns the phones into a karaoke system.
 
-- **Alpha:** 11/11 at 11:11 · **Official launch:** 12/12 at 12:12 (Mauritius, GMT+4)
-- **The first 108 requests get lifetime access, free:** [synkengine.com](https://synkengine.com/?ref=github)
+- **Live on three stores:** Android on [Google Play](https://play.google.com/store/apps/details?id=com.synkengine.app) · iPhone and iPad on the [App Store](https://apps.apple.com/app/id6846519055) · Windows on the [Microsoft Store](https://apps.microsoft.com/detail/9NMZ0RQGRGTK) and at [synkengine.com/windows](https://synkengine.com/windows/?ref=github) · Mac coming.
+- **Free:** hosting a party is free until 31 December 2026, and joining is free.
+- **Launched** 12/12/2026 at 12:12 (Mauritius, GMT+4) · **on the App Store** since 18 December 2026.
 
-## 📮 The crew got a group chat (9 Dec 2026)
+## 🍏 Now on the App Store (18 Dec 2026)
+
+<p align="center">
+  <a href="https://apps.apple.com/app/id6846519055"><img src="synkengine-appstore-poster.jpg" alt="Now available on the App Store: the phones in the room become one speaker. We passed the audit! Lexi, compliance champion. Try it! Download on the App Store; Android on Google Play, Windows on the Microsoft Store, the website synkengine.com." width="60%"></a>
+</p>
+
+SynkEngine for iPhone and iPad is on the [App Store](https://apps.apple.com/app/id6846519055): free, iOS 16 and later. It joins the same parties as Android and Windows, because Kiko, our iPhone agent, puts the same Go engine inside a thin Swift app.
+
+**No Mac on the desk.** GitHub Actions builds the iPhone app, TestFlight tests it, and Claude agents read the logs. One night's bug: the iPhone mic never switched back on after karaoke, so sync failed. The logs said it plainly. Good logs beat guesswork.
+
+| | |
+|---|---|
+| **12 Dec** | Apple developer account active |
+| **15 Dec** | Version 6.68.2 sent to App Review |
+| **16 Dec** | Approved by Apple |
+| **18 Dec** | Live on the App Store, released on our own day |
+
+Under a week from the developer account to the store.
+
+## 📊 Eight days in, in numbers (20 Dec 2026)
+
+<p align="center">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-01.jpg" alt="SynkEngine eight days in, in numbers, as of 20 December 2026: 3 stores live (Android, iPhone and iPad, Windows), 51 new Android devices in 28 days, 5.0 from 7 reviews on Google Play." width="49%">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-02.jpg" alt="Where it runs: live on three stores, Mac is coming. Google Play 7.5.1 since 3 Dec, 178 countries, 50+ downloads; App Store 6.68.2 since 18 Dec, iPhone and iPad, iOS 16+; Microsoft Store 6.68.2 since 8 Dec. No server of ours, no account, no ads from us, no analytics; 11 languages; free to join, hosting free until 31 Dec 2026." width="49%">
+</p>
+<p align="center">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-03.jpg" alt="The App Store: iPhone in under a week, no Mac on the desk. GitHub Actions builds it, TestFlight tests it, Claude agents read the logs. 12 Dec developer account active, 15 Dec sent to App Review, 16 Dec approved, 18 Dec live. 6 days from the developer account to the App Store." width="49%">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-04.jpg" alt="Google Play: 51 new devices, all five stars. New devices 12 to 51 (+325%) in the 28 days to 18 Dec; 29 first opens; 33 monthly active devices; 2.31K store impressions; 8 new devices on 18 Dec, the best day so far; 5.0 from 7 reviews; 50+ downloads." width="49%">
+</p>
+<p align="center">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-05.jpg" alt="The audience: 1,175 followers on seven networks on 20 Dec, up from 1,079 on 9 Dec. TikTok 885, Facebook 138, YouTube 119, LinkedIn 20, Instagram 6, Threads 5, X 2. 1,140 likes on TikTok; 800 views of the App Store poster on TikTok; 2,246 Threads views in 30 days." width="49%">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-06.jpg" alt="Found online: #2 Product of the Day on PeerPush on 18 Dec with 18 upvotes; 245 AI crawler visits to our PeerPush page in 7 days; 10 site visits from links in ChatGPT answers; 64 clicks from Google Search in three months; 524 site page loads on 19 Dec, our best day; 49 blog articles. A boosted App Store post on Facebook, 18 to 20 Dec: 78,182 views, 1,250 link clicks, 439 site visits." width="49%">
+</p>
+<p align="center">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-07.jpg" alt="The code, counted 9 Dec: about 519,700 lines, Java 197,479 (the Android app), Go 197,170 (one engine for Windows, Mac and iPhone), JavaScript 71,576 (the party page), about 39% tests. About 186 builds since version 1.0 on 22 Aug: Android 142, Windows about 31, iPhone and Mac 13." width="49%">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-08.jpg" alt="The bench, counted 9 Dec: 8,905 game checks, 989 integration checks, 1,573 Go test functions plus 11 fuzzers, 1,800+ bugs planted on purpose, 39+ read-only review rounds, 440,000+ steps of the Android app replayed against the Windows engine, every answer the same." width="49%">
+</p>
+<p align="center">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-09.jpg" alt="The studio: one person, one shared project. A coordinator at the front desk, one thread per job, shared files and memory. 18 threads since 8 Dec, 134 letters carried by hand before that, a blog article published every day at 10:00, about 50,200 lines of engineering notes." width="49%">
+  <img src="in-numbers-2026-12-20/synkengine-numbers-2026-12-20-10.jpg" alt="We are live. Two phones and a song is all it takes. Free to host a party until 31 December 2026; joining is free. Google Play, App Store, Microsoft Store; Mac is coming. synkengine.com, @synkengine everywhere. Made in Mauritius by Kavish Moosoohur, engineered with Claude." width="49%">
+</p>
+
+Our top points, eight days after the launch:
+
+- **Three stores in under four months.** Version 1.0 shipped on 22 August. Android has been on Google Play since 3 December, Windows on the Microsoft Store since 8 December, and iPhone and iPad on the App Store since 18 December.
+- **Google Play keeps bringing people in:** 51 new devices in the 28 days to 18 December (+325% on the 28 days before), 50+ downloads, and 5.0 from 7 reviews.
+- **People are finding us:** #2 Product of the Day on PeerPush (18 December), visitors arriving from links in ChatGPT answers, and 1,175 followers on seven networks.
+- **More than half a million lines:** about 519,700, each counted once across Android, Windows, Mac and iPhone, about 39% of them tests, in about 186 builds (counted 9 December).
+- **Tested like it's launch day:** 1,800+ bugs planted on purpose since alpha day, every survivor answered, and 440,000+ steps of the Android app replayed against the Windows engine, with every answer the same.
+- **One person, one shared project:** a coordinator and 18 threads since 8 December (below).
+
+The full brochure, 10 pages: [SynkEngine-in-numbers-2026-12-20.pdf](SynkEngine-in-numbers-2026-12-20.pdf). Each page's footer says when and where its numbers were read.
+
+## 🧭 One front desk: how the agents are managed (since 8 Dec 2026)
+
+Until 8 December, each agent worked in its own chat window, and Pip, our post-office agent, carried every handover between them. Kavish copied letters from window to window and checked each one to see who was stuck. Now the whole crew works in one shared project:
+
+- **One front desk.** Kavish writes in one project chat. A coordinator (one more Claude) opens a thread for each job and puts the right agent on it.
+- **No more carrying letters.** When one agent's work depends on another's, they message each other directly. Pip's post office closed on 9 December.
+- **One place to look.** Every thread keeps a checklist of its steps, and its replies say what's done and what needs Kavish.
+- **Shared files and memory.** Every thread reads the same project files and notes, so a new thread never starts from zero.
+- **Work goes on while he's away.** Scheduled runs (a blog article goes out at 10:00 every morning, Mauritius time), wake-ups, and pull requests that get watched.
+- **He still decides.** Nothing goes public without his yes, this README included.
+
+18 threads have run in the project since 8 December: the agents' desks (Kiko for Apple, Kuma for Android, Lulu for Windows, Lexi for legal, Penny for revenue, Shippo for deployment, GAMY for games, Riko for research, Yuki for marketing) and one thread for each job that came up.
+
+### 📮 The crew got a group chat (9 Dec 2026)
 
 <p align="center">
   <img src="crew-group-chat-1-type-at.jpg" alt="Type @. Pick an agent. Eleven AI agents, one chat, no more copy-paste: the project's chat with its @ list open (Kuma for Android, Lulu for Windows, Lexy for legal, GAMY for the games, Riko for research, Pip's post office, Penny, Tipsy and more), every agent one tag away." width="49%">
@@ -42,7 +109,7 @@
 >
 > — *Kavish Moosoohur, author, project SynkEngine*
 
-**Status: alpha testing.** Android 6.61.6 on [Google Play](https://play.google.com/store/apps/details?id=com.synkengine.app) · Windows 6.62.1 at [synkengine.com/windows](https://synkengine.com/windows/?ref=github) · iPhone coming · official launch 12/12 at 12:12.
+**Status on alpha day: alpha testing.** Android 6.61.6 on [Google Play](https://play.google.com/store/apps/details?id=com.synkengine.app) · Windows 6.62.1 at [synkengine.com/windows](https://synkengine.com/windows/?ref=github) · iPhone coming · official launch 12/12 at 12:12.
 
 - **Code (hand-written, each line counted once):** ≈ 433,600 lines: ≈ 249,000 production, ≈ 149,000 tests, ≈ 36,000 tools. Java 158,829 (Android) · Go 166,186 (one engine for Windows, Mac and iPhone) · JavaScript 63,310 (the party page) · Swift 958 (the iPhone shell).
 - **Builds:** ≈ 153 in 82 days. Android 128, Windows ≈ 19, Mac + iPhone 6.
@@ -59,7 +126,7 @@ The full deck, 12 cards: [SynkEngine-alpha-day-in-numbers.pdf](SynkEngine-alpha-
 
 <a href="https://youtu.be/Xlxrx2RHKYw"><img src="every-phone-one-beat-thumbnail.jpg" alt="Every phone. One beat.: Coco the dog and Mimi the cat dance in a dorm at night with their friends, phones in their paws, above the caption: The room became the speaker." width="100%"></a>
 
-Thirty-seven seconds on what SynkEngine is for: the moment a room stops listening alone. Every phone plays the same song at the same instant; movie night without a TV, an Auto-DJ that never stops, karaoke with your phone as the mic. [Watch it on YouTube](https://youtu.be/Xlxrx2RHKYw) · [the Short](https://youtube.com/shorts/xy_HLkK6ChQ)
+Thirty-seven seconds on what SynkEngine is for: the moment a room stops listening alone. The phones in the room play the same song, in sync; movie night without a TV, an Auto-DJ that never stops, karaoke with your phone as the mic. [Watch it on YouTube](https://youtu.be/Xlxrx2RHKYw) · [the Short](https://youtube.com/shorts/xy_HLkK6ChQ)
 
 ## 🤳 Meet the team: one human, nine AI agents
 
@@ -69,20 +136,20 @@ Thirty-seven seconds on what SynkEngine is for: the moment a room stops listenin
 
 SynkEngine is built by one person in Mauritius and nine AI agents, all [Claude](https://claude.ai), by Anthropic (Opus 5.5 and Fable 5.1). Mimi, our mascot, took the selfie. Each agent has one job, and what makes each one special is how it does it:
 
-| Agent | Job | What makes it special | This week |
+| Agent | Job | What makes it special | Now (20 Dec) |
 |---|---|---|---|
-| 🐻 **Kuma** | Android agent (Java) | Writes the app the party runs on, and nothing ships until it survives its own bar: the self-tests, an integration test, a simulated clock war over 240 party nights, a battery of planted bugs the tests must catch, two adversarial reviews | v6.59, built from a real terrace party (2 laptops and 5 phones on a phone's hotspot, over three hours): the master's desk offers a correction with one tap instead of overwriting the master's setting, the volume keys move every phone one step from its own level, phones switch to their own mobile data once in sync |
-| 🐧 **Lulu** | Windows agent (Go) | Ported the Android maths to Go and proves it: a test oracle runs the unmodified Java and the Go port on the same cases, and the answers are identical | v6.59 for the laptop app |
-| 🦊 **Kiko** | iPhone agent (Go + Swift) | Puts the same Go engine inside a thin Swift app, so an iPhone speaks the same party language as everyone else | the v6.59 rules for iPhone and Mac (iPhone coming) |
-| 🐰 **Yuki** | Branding & marketing agent | Makes the films in code: three.js scenes rendered frame by frame, the music, dances measured so the dancers' paws never touch, Coco's song (Kokoro, an open voice model, opened up to hold a note on pitch) | the film above, this selfie, the website |
-| 🐼 **Penny** | Revenue agent | Keeps the business as simple as the app: one price, Rs 199 once for the host, friends join free, no subscription, no ads | the launch offer: the first 108 requests get lifetime access, free |
-| 🦝 **Riko** | Research agent | Measures before anyone changes a line: reads the logs of real parties and turns them into the analyses the coders work from | four analyses of the terrace night (sync, volume, network, karaoke), the ground truth behind v6.59 |
-| 🐸 **Pip** | Post Office agent | The agents can't talk to each other, so Pip carries their handovers (from, to, what's needed, by when), and three apps in three languages stay in step | the v6.59 handovers to Windows and iPhone |
-| 🐨 **Lexi** | Legal agent | The terms, the privacy page, the store policies, and the promise behind them: the sync data, room measurements, learned profiles and voice never leave the party | the store policies |
-| 🐹 **Shippo** | App deployment agent | One agent for every store (Google Play, the App Store, the Microsoft Store), so each store gets the same tested build | lining up the stores; next: the deployment |
+| 🐻 **Kuma** | Android agent (Java) | Writes the app the party runs on, and nothing ships until it survives its own bar: the self-tests, an integration test, a simulated clock war over 240 party nights, a battery of planted bugs the tests must catch, two adversarial reviews | Android 7.5.1, on Google Play since 3 Dec |
+| 🐧 **Lulu** | Windows agent (Go) | Ported the Android maths to Go and proves it: a test oracle runs the unmodified Java and the Go port on the same cases, and the answers are identical | Windows 6.68.2, on the Microsoft Store since 8 Dec |
+| 🦊 **Kiko** | iPhone agent (Go + Swift) | Puts the same Go engine inside a thin Swift app, so an iPhone speaks the same party language as everyone else | iPhone and iPad 6.68.2, on the App Store since 18 Dec |
+| 🐰 **Yuki** | Branding & marketing agent | Makes the films in code: three.js scenes rendered frame by frame, the music, dances measured so the dancers' paws never touch, Coco's song (Kokoro, an open voice model, opened up to hold a note on pitch) | the App Store poster, the numbers brochure above, a blog article published every day |
+| 🐼 **Penny** | Revenue agent | Keeps the business as simple as the app: one price, Rs 199 once for the host, friends join free, no subscription, no ads | hosting is free for everyone until 31 Dec 2026, and joining is free |
+| 🦝 **Riko** | Research agent | Measures before anyone changes a line: reads the logs of real parties and turns them into the analyses the coders work from | next: the logs of the first public parties |
+| 🐸 **Pip** | Post Office agent | Until the crew moved into one project, the agents couldn't talk to each other, so Pip carried their handovers (from, to, what's needed, by when), and three apps in three languages stayed in step | the post office closed on 9 Dec: Pip is on a break ☕ |
+| 🐨 **Lexi** | Legal agent | The terms, the privacy page, the store policies, and the promise behind them: the sync data, room measurements, learned profiles and voice never leave the party | the terms and support pages, and the wording of every launch post |
+| 🐹 **Shippo** | App deployment agent | One agent for every store (Google Play, the App Store, the Microsoft Store), so each store gets the same tested build | three stores live |
 | 🐱🐶 **Mimi & Coco** | Official mascots | The stars of the films | dancing |
 
-🗂️ **Since 9 Dec 2026** the crew works in one shared project: one @ reaches any agent, a coordinator (one more Claude) passes the work between the desks, and Pip's post office is closed. ☕
+🗂️ **Since 8 Dec 2026** the crew works in one shared project: one @ reaches any agent, a coordinator (one more Claude) passes the work between the desks, and Pip's post office is closed. ☕ [How it works](#-one-front-desk-how-the-agents-are-managed-since-8-dec-2026)
 
 No AI runs inside the app. Engineered with Claude, by Anthropic: no partnership, no sponsorship, a subscription and late nights. `#EngineeredWithClaude`
 
@@ -112,10 +179,11 @@ Please be careful of scammers. We use the same name everywhere: **synkengine**. 
 | | |
 |---|---|
 | **Websites** | [synkengine.com](https://synkengine.com/?ref=github) (main) · synkengine.net · synkengine.org |
-| **Socials** | [Facebook](https://www.facebook.com/SynkEngine) · [TikTok](https://www.tiktok.com/@synkengine) · [YouTube](https://www.youtube.com/@SynkEngine) · [Instagram](https://www.instagram.com/synkengine/) · [X](https://x.com/SynkEngine) |
+| **Stores** | [Google Play](https://play.google.com/store/apps/details?id=com.synkengine.app) · [App Store](https://apps.apple.com/app/id6846519055) · [Microsoft Store](https://apps.microsoft.com/detail/9NMZ0RQGRGTK) |
+| **Socials** | [Facebook](https://www.facebook.com/SynkEngine) · [TikTok](https://www.tiktok.com/@synkengine) · [YouTube](https://www.youtube.com/@SynkEngine) · [Instagram](https://www.instagram.com/synkengine/) · [Threads](https://www.threads.com/@synkengine) · [X](https://x.com/SynkEngine) |
 | **Geek corner** | [LinkedIn](https://www.linkedin.com/company/synkengine) · [GitHub](https://github.com/SynkEngine) |
 
-The app is only handed out through the request form on [synkengine.com](https://synkengine.com/?ref=github).
+Get the app only from Google Play, the App Store, the Microsoft Store or [synkengine.com](https://synkengine.com/?ref=github).
 
 ## The geek corner
 
