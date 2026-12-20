@@ -221,7 +221,7 @@ Please be careful of scammers. We use the same name everywhere: **synkengine**. 
 | **Websites** | [synkengine.com](https://synkengine.com/?ref=github) (main) · synkengine.net · synkengine.org |
 | **Stores** | [Google Play](https://play.google.com/store/apps/details?id=com.synkengine.app) · [App Store](https://apps.apple.com/app/id6846519055) · [Microsoft Store](https://apps.microsoft.com/detail/9NMZ0RQGRGTK) |
 | **Socials** | [Facebook](https://www.facebook.com/SynkEngine) · [TikTok](https://www.tiktok.com/@synkengine) · [YouTube](https://www.youtube.com/@SynkEngine) · [Instagram](https://www.instagram.com/synkengine/) · [Threads](https://www.threads.com/@synkengine) · [X](https://x.com/SynkEngine) |
-| **Geek corner** | [LinkedIn](https://www.linkedin.com/company/synkengine) · [GitHub](https://github.com/SynkEngine) |
+| **Geek corner** | [LinkedIn](https://www.linkedin.com/company/synkengine) · [GitHub](https://github.com/SynkEngine) · [Claude](https://claude.ai/u/synkengine) |
 
 Get the app only from Google Play, the App Store, the Microsoft Store or [synkengine.com](https://synkengine.com/?ref=github).
 
