@@ -63,6 +63,38 @@ Our top points, eight days after the launch:
 
 The full brochure, 10 pages: [SynkEngine-in-numbers-2026-12-20.pdf](SynkEngine-in-numbers-2026-12-20.pdf). Each page's footer says when and where its numbers were read.
 
+## 🛠 Under the hood: the tech edition (20 Dec 2026)
+
+<p align="center">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-03.jpg" alt="An iPhone app, no Mac on the desk. Five steps: Windows' release merged three-way under the Apple shells; the suites in a Linux container (Go, the page in Chromium and WebKit, two iPhones in one party in network namespaces, Swift checked with tree-sitter); GitHub Actions on a macOS runner; TestFlight onto a real iPhone, then Claude agents read the logs; the App Store, sent 15 Dec, approved 16 Dec, live 18 Dec. Build 135's suites: 299 checks on the iPhone's screen, two iPhones in one party 20 of 20, 34 Go packages ok." width="49%">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-04.jpg" alt="The launch screen that never ended: build 132 on an iPhone 15. The cause: the engine's start waited for itself, one lock held through the start while the saved microphone switch called back under it. Why it hid, how it was reproduced through the C API, and the fix: two locks, new tests that fail on 132 and pass on 133." width="49%">
+</p>
+<p align="center">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-05.jpg" alt="Playing YouTube by YouTube's rules: only on screen, never sliced across a wall of phones, nothing in front of the player, never smaller than 200 by 200; on Google Play no internal endpoints, no in-app browser, no synthetic taps, thumbnails kept 30 days at most." width="49%">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-08.jpg" alt="A budget for every path, miss it and the run fails: one whole sync tick 2.78 µs of a 7,000 µs budget, a voice frame both ends 28.2 µs of 1,000 µs, the host's network tick for 25 devices 163 µs of 2,000 µs (a bench case, not a party size), a guest reading that report 51 µs of 1,000 µs. A phone's network report 142 bytes; the Android app 8.31 MB; the iPhone app 16.4 MB." width="49%">
+</p>
+
+<details>
+<summary>All 10 pages of the tech edition</summary>
+<p align="center">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-01.jpg" alt="SynkEngine, under the hood: 0 Macs on the desk, 3 rulebooks (YouTube, Google Play, the App Store), 1,800+ bugs planted on purpose." width="49%">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-02.jpg" alt="One Go engine, three shells around it: Android in Java; Windows in WebView2 with no cgo; Mac in pure Go through purego; iPhone and iPad as a C archive behind a thin Swift shell with the page in a WKWebView." width="49%">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-06.jpg" alt="One app, three rulebooks: Google Play's Dist.PLAY_STORE switch, the App Store's build constant and rule 2.3.10, both phone stores compiled without poker, and the paperwork." width="49%">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-07.jpg" alt="The bench, counted 9 Dec: 8,905 game checks, 989 integration checks, 1,573 Go test functions plus 11 fuzzers, 1,800+ planted bugs, 39+ read-only review rounds, 440,000+ replayed steps." width="49%">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-09.jpg" alt="Agents that check each other's work: planted bugs, read-only reviews, the oracle, every fix pinned, no easy flakes, field logs." width="49%">
+  <img src="under-the-hood-2026-12-20/synkengine-under-the-hood-2026-12-20-10.jpg" alt="What it runs on and what comes next: Java, Go, JavaScript, Swift, WebView2, WKWebView, purego, GitHub Actions, TestFlight, Chromium, WebKit, tree-sitter. Next: the Mac app and the logs of the first public parties." width="49%">
+</p>
+</details>
+
+- **An iPhone app with no Mac on the desk.** Each Windows release is merged three-way under the Apple shells and tested in a Linux container: the Go suites, the page in Chromium and WebKit, the real engine as two iPhones in one party in network namespaces, and the Swift checked with tree-sitter. GitHub Actions builds it on a macOS runner and sends it to TestFlight, and Claude agents read the logs. The only Mac is a cloud runner.
+- **Found from the logs.** Build 132 never left its launch screen: the engine's start waited for itself, holding one lock while the saved microphone switch called back under it. It was reproduced through the C API exactly as the Swift shell calls it, fixed with two locks, and pinned by tests that fail on 132 and pass on 133.
+- **YouTube's rules.** The player plays only when it's on screen, a YouTube picture is never split across a wall of phones, nothing sits in front of the player, and it's never smaller than 200 × 200. On Google Play there are no internal endpoints, no in-app browser and no synthetic taps.
+- **Three rulebooks, compiled in.** Google Play has one switch (`Dist.PLAY_STORE`) that drops the other build's branches. The App Store build has no trial clock, code entry, licence sheet, price words or other platform names (rule 2.3.10), and puts Report and Block in every guest's row. Both phone stores are compiled without poker.
+- **A budget for every path.** A script fails the run when a hot path misses its budget: one whole sync tick takes 2.78 µs of 7,000 µs, and a voice frame 28.2 µs of 1,000 µs (Android 6.57 on the bench).
+- **Agents that check each other's work:** 1,800+ planted bugs, 39+ read-only review rounds, an oracle that runs the unmodified Android classes against the Go engine, and every fix held by a test.
+
+The tech edition, 10 pages: [SynkEngine-under-the-hood-2026-12-20.pdf](SynkEngine-under-the-hood-2026-12-20.pdf).
+
 ## 🧭 One front desk: how the agents are managed (since 8 Dec 2026)
 
 Until 8 December, each agent worked in its own chat window, and Pip, our post-office agent, carried every handover between them. Kavish copied letters from window to window and checked each one to see who was stuck. Now the whole crew works in one shared project:
